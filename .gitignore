@@ -36,9 +36,6 @@ env/
 # Streamlit
 .streamlit/
 
-# Database config (hassas bilgiler)
-db_config.py
-
 # OS
 .DS_Store
 Thumbs.db
